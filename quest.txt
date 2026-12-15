@@ -1,1 +1,2 @@
 level 1 start
+boss: slime king
