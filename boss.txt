@@ -1,2 +1,1 @@
-boss AI level 1
-slam attack
+attack_power = 16
